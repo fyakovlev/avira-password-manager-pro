@@ -62,3 +62,4 @@ Set the auto lock timeout to a few minutes from day one. A vault that stays unlo
 Avira Password Manager Pro is a product of Avira Operations GmbH and Co. KG. This page is an independent write-up and is not affiliated with or endorsed by Avira. Feature availability and interface details may vary by version and licence tier.
 
 <!-- m:7981db55af -->
+
